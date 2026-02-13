@@ -6,8 +6,8 @@ export const EMAIL_CONFIG = {
 };
 
 export const TELEGRAM_CONFIG = {
-  BOT_TOKEN: "7903840375:AAGTb8nh2OXsIh88gGQieDQuJdLdiEVMKWM",
-  CHAT_ID: "5582715513",
+  BOT_TOKEN: import.meta.env.VITE_TELEGRAM_BOT_TOKEN,
+  CHAT_ID: import.meta.env.VITE_TELEGRAM_CHAT_ID,
 };
 
 export const PRONOUN_QUESTIONS: Question[] = [
